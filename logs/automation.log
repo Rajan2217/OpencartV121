@@ -1,0 +1,38 @@
+19:22:54.184 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\vtraj\OneDrive\Desktop\SeleniumProjects\OpencartV121\master.xml"
+19:22:58.235 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\vtraj\OneDrive\Desktop\SeleniumProjects\OpencartV121\master.xml
+
+19:24:12.228 [main] INFO  testCases.TC002_LoginTest - ******Starting TC002_LoginTest
+19:24:47.471 [main] INFO  testCases.TC002_LoginTest - ****** Finished TC_002_LoginTest ******
+15:23:37.349 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\vtraj\OneDrive\Desktop\SeleniumProjects\OpencartV121\master.xml"
+15:23:37.835 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\vtraj\OneDrive\Desktop\SeleniumProjects\OpencartV121\master.xml
+
+15:26:51.686 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\vtraj\OneDrive\Desktop\SeleniumProjects\OpencartV121\master.xml"
+15:26:52.138 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\vtraj\OneDrive\Desktop\SeleniumProjects\OpencartV121\master.xml
+
+15:27:50.258 [main] INFO  testCases.TC002_LoginTest - ******Starting TC002_LoginTest
+15:29:35.938 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\vtraj\OneDrive\Desktop\SeleniumProjects\OpencartV121\master.xml"
+15:29:36.377 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\vtraj\OneDrive\Desktop\SeleniumProjects\OpencartV121\master.xml
+
+15:29:48.251 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****
+15:29:48.418 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link.. 
+15:29:54.147 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link.. 
+15:29:54.156 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details...
+15:30:01.739 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finished TC001_AccountRegistrationTest *****
+15:37:36.589 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****
+15:37:36.766 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link.. 
+15:37:38.202 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link.. 
+15:37:38.209 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details...
+15:37:42.949 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finished TC001_AccountRegistrationTest *****
+15:37:56.787 [main] INFO  testCases.TC002_LoginTest - ******Starting TC002_LoginTest
+15:38:01.452 [main] INFO  testCases.TC002_LoginTest - ****** Finished TC_002_LoginTest ******
+16:03:43.896 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****
+16:03:44.515 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link.. 
+16:03:47.487 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link.. 
+16:03:47.555 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details...
+16:03:54.932 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finished TC001_AccountRegistrationTest *****
+16:04:09.288 [main] INFO  testCases.TC002_LoginTest - ******Starting TC002_LoginTest
+16:04:14.075 [main] INFO  testCases.TC002_LoginTest - ****** Finished TC_002_LoginTest ******

@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: testCases.TC002_LoginTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.07 s -- in testCases.TC002_LoginTest
